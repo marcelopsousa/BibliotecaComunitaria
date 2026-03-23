@@ -1,0 +1,3 @@
+﻿namespace BibliotecaComunitaria.Application.Commands.SolicitarEmprestimo;
+
+public record SolicitarEmprestimoCommand(Guid LivroId);

@@ -1,0 +1,3 @@
+﻿namespace BibliotecaComunitaria.Application.Commands.DevolverEmprestimo;
+
+public record DevolverEmprestimoCommand(Guid EmprestimoId);
